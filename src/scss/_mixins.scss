@@ -1,0 +1,15 @@
+@use 'variables' as *;
+
+@mixin from-tablet {
+  @media (min-width: $tablet) { @content; }
+}
+
+@mixin field {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba($ink, .55);
+  border-radius: $radius;
+  font: inherit;
+
+  &:focus { outline: 2px solid $plum; outline-offset: 1px; }
+}

@@ -1,0 +1,96 @@
+{
+  "key": "group_salon_home",
+  "title": "Home page",
+  "fields": [
+    {
+      "key": "field_salon_headline",
+      "label": "Headline",
+      "name": "headline",
+      "type": "text"
+    },
+    {
+      "key": "field_salon_intro",
+      "label": "Intro",
+      "name": "intro",
+      "type": "textarea",
+      "rows": 3
+    },
+    {
+      "key": "field_salon_phone",
+      "label": "Phone",
+      "name": "phone",
+      "type": "text"
+    },
+    {
+      "key": "field_salon_services",
+      "label": "Services",
+      "name": "services",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Add service",
+      "sub_fields": [
+        {
+          "key": "field_salon_s_name",
+          "label": "Name",
+          "name": "name",
+          "type": "text",
+          "required": 1
+        },
+        {
+          "key": "field_salon_s_text",
+          "label": "Description",
+          "name": "text",
+          "type": "textarea",
+          "rows": 2
+        },
+        {
+          "key": "field_salon_s_price",
+          "label": "Price",
+          "name": "price",
+          "type": "text"
+        },
+        {
+          "key": "field_salon_s_min",
+          "label": "Minutes",
+          "name": "minutes",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "key": "field_salon_faqs",
+      "label": "Questions",
+      "name": "faqs",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Add question",
+      "sub_fields": [
+        {
+          "key": "field_salon_f_q",
+          "label": "Question",
+          "name": "question",
+          "type": "text",
+          "required": 1
+        },
+        {
+          "key": "field_salon_f_a",
+          "label": "Answer",
+          "name": "answer",
+          "type": "textarea",
+          "rows": 3
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "active": true,
+  "modified": 1798570000
+}

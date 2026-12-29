@@ -1,0 +1,24 @@
+// Styles the Gravity Forms booking form, including its error messages.
+@use 'sass:color';
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.booking {
+  .gform_fields { display: grid; gap: 18px; padding: 0; margin: 0; list-style: none;
+    @include from-tablet { grid-template-columns: 1fr 1fr; }
+  }
+  .gfield--width-full { grid-column: 1 / -1; }
+  .gfield_label { display: block; margin-bottom: 6px; font-weight: 600; }
+
+  input:not([type='submit']), select, textarea { @include field; }
+
+  .gfield_error {
+    input, select, textarea { border-color: $error; }
+    .validation_message { margin-top: 6px; color: $error; font-size: .9rem; }
+  }
+  .gform_button {
+    margin-top: 20px; padding: 13px 30px; border: 0; border-radius: 99px;
+    background: $plum; color: #fff; font-weight: 600; cursor: pointer;
+    &:hover { background: color.adjust($plum, $lightness: -8%); }
+  }
+}
